@@ -1,0 +1,59 @@
+<!--
+Consigna:
+Trabajo Práctico 1 - CSS: Introducción, sintaxis, selectores, colores y fondos.
+
+Armar una tarjeta de perfil personal (foto, nombre, bio y habilidades) y
+aplicarle estilos con un archivo CSS externo.
+
+• Actividad 1 - Introducción y sintaxis básica:
+  - Vincular style.css con <link rel="stylesheet">.
+  - Escribir al menos una regla con selector de tipo (body o h1)
+    que defina font-family.
+
+• Actividad 2 - Selectores, colores y fondos:
+  - Estilizar con un selector de id (#site-header), uno de clase (.card)
+    y uno descendiente (.card p).
+  - Aplicar background-color y color en al menos dos elementos respetando
+    la paleta indicada:
+      #site-header  → #2c3e50 / #ffffff
+      .card         → #ffffff
+      .card p       → #555555
+      .skills li    → #2c9d5f / #ffffff
+      body          → #f0f2f5
+-->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TP01 Semana 2</title>
+    <!-- Actividad 1: vínculo con la hoja de estilos externa -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Selector de id: encabezado único de la página -->
+    <header id="site-header">
+        <h1 id="site-title">TP01 Semana 2 (Tarjeta Perfil)</h1>
+    </header>
+
+    <main>
+        <!-- Selector de clase: tarjeta reutilizable -->
+        <div class="card">
+            <img class="avatar" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRU8fN-8R3Rpv_A6ANOGixYSRIF-fCGuhFU4ln1TZ004Q&s=10" alt="Persona logo">
+            <h2 class="name">Carlos</h2>
+            <p class="bio">Carlos es una persona que tiene muchas habilidades</p>
+
+            <!-- Lista de habilidades -->
+            <ul class="skills">
+                <li>Habilidades de Cocina</li>
+                <li>Habilidades de Programación</li>
+                <li>Habilidades de Kung Fu</li>
+            </ul>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; El perfil de Carlos 2026</p>
+    </footer>
+</body>
+</html>

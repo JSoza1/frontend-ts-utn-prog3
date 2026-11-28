@@ -1,0 +1,101 @@
+<!--
+Consigna:
+Actividad Integradora HTML - Food Store.
+
+Desarrollar la estructura de un proyecto de tienda usando HTML5 puro,
+maquetando la vista del cliente (catálogo) y la del administrador (gestión).
+
+• index.html (Vista del Catálogo):
+  - <header> con <h1> "Food Store" y <nav> con enlaces a Inicio, Mis Pedidos,
+    Carrito y Panel Admin (admin.html).
+  - <aside> con la lista de categorías.
+  - <main> con un buscador y una sección de productos usando <article>:
+    imagen, <h3>, descripción, precio en <strong> y botón "Agregar".
+  - <footer> con información de contacto.
+
+• admin.html (Vista del Administrador):
+  - <header> con el título "Panel de Administración" y enlace para volver a index.html.
+  - <table> de inventario con <thead> (ID, Imagen, Nombre, Categoría, Precio,
+    Stock, Acciones) y <tbody> con al menos 3 filas.
+  - Un <form> dentro de <details> para "Agregar Producto Rápido" con Nombre,
+    Precio (number), Stock (number) y Categoría (<select>).
+
+• Consideraciones:
+  - Los enlaces entre index.html y admin.html deben funcionar.
+  - Las imágenes deben tener su atributo alt.
+-->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Store</title>
+</head>
+<body>
+    <!-- Cabecera del sitio con navegación -->
+    <header>
+    <h1>Food Store</h1>
+    <nav>
+        <ul>
+            <li><a href="#">Inicio</a></li>
+            <li><a href="#">Mis pedidos</a></li>
+            <li><a href="#">Carrito</a></li>
+            <!-- Enlace que conecta con la vista del administrador -->
+            <li><a href="admin.html">Panel Admin</a></li>
+        </ul>
+    </nav>
+    </header>
+    <hr>
+
+    <!-- Barra lateral con las categorías -->
+    <aside>
+        <h2>Categorías</h2>
+        <ul>
+            <li><a href="#">Hamburguesas</a></li>
+            <li><a href="#">Pizzas</a></li>
+            <li><a href="#">Bebidas</a></li>
+        </ul>
+    </aside>
+
+    <!-- Contenido principal: buscador y productos -->
+    <main>
+        <!-- Formulario de búsqueda (solo estructura) -->
+        <form action="#">
+            <label for="buscarProducto">Buscar Producto:</label>
+            <input type="text" id="buscarProducto" placeholder="Ej: Hamburguesas">
+            <button type="submit">Buscar</button>
+        </form>
+
+        <section>
+            <h2>Productos Destacados</h2>
+
+            <!-- Cada producto es un <article> independiente -->
+            <article>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT08WHJvZuEkMrTmEDZ61xAIF4q5MVdkiWaop8wPGRRIg&s=10" alt="Super Hamburguesa" width="300" height="200">
+                <h3>Super Hamburguesa</h3>
+                <p>Una hamburguesa deliciosa con carne de wagyu, lechuga, tomate y queso.</p>
+                <!-- Precio resaltado con <strong> -->
+                <p>Precio: <strong>$10.99</strong></p>
+                <button>Agregar</button>
+            </article>
+
+            <br>
+
+            <article>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTN9l28yWZMsuQerbKgHi8RZyeLR0DfRh3xhUQEsaSj3w&s=10" alt="Pizza Suprema" width="300" height="200">
+                <h3>Pizza Suprema</h3>
+                <p>Pizza con pepperoni y mucho queso.</p>
+                <p>Precio: <strong>$22.00</strong></p>
+                <button>Agregar</button>
+            </article>
+        </section>
+    </main>
+    <br>
+    <hr>
+
+    <!-- Pie de página con datos de contacto -->
+    <footer>
+        <p>Información de contacto: info@foodstore.com | Tel: (123) 456-7890</p>
+    </footer>
+</body>
+</html>

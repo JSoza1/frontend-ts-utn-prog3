@@ -1,0 +1,151 @@
+<!--
+Vista del Administrador - Integrador HTML "Food Store".
+La consigna completa de este ejercicio está al comienzo de index.html.
+
+En este archivo se resuelve la segunda vista:
+  - <header> con el título "Panel de Administración" y enlace para volver a la tienda.
+  - <table> de inventario con <thead> y al menos 3 filas en <tbody>.
+  - Formulario "Agregar Producto Rápido" dentro de un <details>, con Nombre,
+    Precio (number), Stock (number) y Categoría (<select>).
+-->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel de Administración</title>
+</head>
+<body>
+    <!-- Cabecera del panel con navegación de vuelta a la tienda -->
+    <header>
+        <h1>Panel de Administración</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Volver a la tienda</a></li>
+                <li><a href="#">Cerrar Sesión</a></li>
+            </ul>
+        </nav>
+    </header>
+    <hr>
+
+    <main>
+        <!-- Tabla de gestión del inventario -->
+        <section>
+            <h2>Gestión de Productos</h2>
+            <table border="1">
+                <!-- Encabezados de columna -->
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Imagen</th>
+                        <th>Nombre</th>
+                        <th>Categoría</th>
+                        <th>Precio</th>
+                        <th>Stock</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <!-- Filas de datos de ejemplo -->
+                <tbody>
+                    <tr>
+                        <th>1</th>
+                        <td>
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT08WHJvZuEkMrTmEDZ61xAIF4q5MVdkiWaop8wPGRRIg&s=10" alt="Super Hamburguesa" width="100" height="100">
+                        </td>
+                        <td>Super Hamburguesa</td>
+                        <td>Hamburguesas</td>
+                        <td>$10.99</td>
+                        <td>50</td>
+                        <td>
+                            <p>
+                                <a href="Editar">Editar</a> | <a href="Eliminar">Eliminar</a>
+                            </p>
+                        </td>
+                    </tr>
+                    <tr>
+                        <th>2</th>
+                        <td>
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTN9l28yWZMsuQerbKgHi8RZyeLR0DfRh3xhUQEsaSj3w&s=10" alt="Pizza Suprema" width="100" height="100">
+                        </td>
+                        <td>Pizza Suprema</td>
+                        <td>Pizzas</td>
+                        <td>$22.00</td>
+                        <td>30</td>
+                        <td>
+                            <p>
+                                <a href="Editar">Editar</a> | <a href="Eliminar">Eliminar</a>
+                            </p>
+                        </td>
+                    </tr>
+                    <tr>
+                        <th>3</th>
+                        <td>
+                            <img src="https://www.casa-segal.com/wp-content/uploads/2026/01/coca-cola-1lt.png" alt="Coca Cola" width="100" height="100">
+                        </td>
+                        <td>Coca Cola</td>
+                        <td>Bebidas</td>
+                        <td>$2.99</td>
+                        <td>100</td>
+                        <td>
+                            <p>
+                                <a href="Editar">Editar</a> | <a href="Eliminar">Eliminar</a>
+                            </p>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        <br>
+
+        <!-- Formulario plegable para agregar un producto rápido -->
+        <details>
+            <summary>Agregar producto rápido</summary>
+            <form action="#">
+                <fieldset>
+                    <legend>Nuevo producto</legend>
+
+                    <label for="nombreProducto">Nombre del Producto:</label>
+                    <br>
+                    <input type="text" id="nombreProducto" placeholder="Ej: Hamburguesa Especial" required>
+                    <br><br>
+
+                    <!-- Precio y stock con type="number" -->
+                    <label for="precioProducto">Precio:</label>
+                    <br>
+                    <input type="number" id="precioProducto" placeholder="Ej: 15.99" required>
+                    <br><br>
+
+                    <label for="stockProducto">Stock inicial:</label>
+                    <br>
+                    <input type="number" id="stockProducto" placeholder="Ej: 50" required>
+                    <br><br>
+
+                    <label for="categoriaProducto">Categoría:</label>
+                    <br>
+                    <select id="categoriaProducto" required>
+                        <option value="">Seleccione una opción</option>
+                        <option value="hamburguesas">Hamburguesas</option>
+                        <option value="pizzas">Pizzas</option>
+                        <option value="bebidas">Bebidas</option>
+                    </select>
+                    <br><br>
+
+                    <label for="descripcionProducto">Descripción:</label>
+                    <br>
+                    <textarea id="descripcionProducto" placeholder="Ej: Deliciosa hamburguesa con queso" rows="4" cols="40" required></textarea>
+                    <br><br>
+
+                    <button type="submit">Guardar producto</button>
+                </fieldset>
+            </form>
+        </details>
+    </main>
+    <br>
+    <hr>
+
+    <!-- Pie de página del panel -->
+    <footer>
+        <p>Panel de Administración - Food Store</p>
+    </footer>
+</body>
+</html>

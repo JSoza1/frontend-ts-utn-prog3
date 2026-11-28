@@ -1,0 +1,19 @@
+/* Consigna: ver el comienzo de js/main.js.
+   Estilos del catálogo dinámico de Food Store. */
+
+body {
+    padding-left: 2rem;
+    padding-right: 2rem;
+    background-color: rgb(205, 156, 50);
+}
+
+#contenedor-productos {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6rem;
+}
+
+#contenedor-productos img {
+    width: 22rem;
+    height: 15rem;
+}

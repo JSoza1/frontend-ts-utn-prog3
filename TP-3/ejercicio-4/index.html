@@ -1,0 +1,56 @@
+<!-- La consigna y la lógica de renderizado están en js/main.js.
+     Los datos están en js/data.js. -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Store</title>
+    <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+    <header>
+    <h1>Food Store</h1>
+    <nav>
+        <ul>
+            <li><a href="#">Inicio</a></li>
+            <li><a href="#">Mis pedidos</a></li>
+            <li><a href="#">Carrito</a></li>
+            <li><a href="#">Panel Admin</a></li>
+        </ul>
+    </nav>
+    </header>
+    <hr>
+
+    <!-- Barra lateral con las categorías -->
+    <aside>
+        <h2>Categorías</h2>
+        <!-- Este <ul> se llena dinámicamente desde main.js -->
+        <ul id="lista-categorias"></ul>
+    </aside>
+
+    <main>
+        <!-- Formulario de búsqueda (solo estructura) -->
+        <form action="#">
+            <label for="buscarProducto">Buscar Producto:</label>
+            <input type="text" id="buscarProducto" placeholder="Ej: Hamburguesas">
+            <button type="submit">Buscar</button>
+        </form>
+
+        <h2>Productos Destacados</h2>
+
+        <!-- Este contenedor se llena dinámicamente desde main.js -->
+        <section id="contenedor-productos"></section>
+    </main>
+    <br>
+    <hr>
+
+    <footer>
+        <p>Información de contacto: info@foodstore.com | Tel: (123) 456-7890</p>
+    </footer>
+
+    <!-- data.js define los arrays; main.js los recorre y renderiza -->
+    <script src="./js/data.js"></script>
+    <script src="./js/main.js"></script>
+</body>
+</html>

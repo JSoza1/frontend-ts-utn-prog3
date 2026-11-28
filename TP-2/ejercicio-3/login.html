@@ -1,0 +1,72 @@
+<!--
+Consigna:
+Trabajo Práctico Integrador - Página de Login (Food Store).
+
+Crear login.html con su login.css: un formulario de login centrado que incluya:
+  1. Logo o título "Food Store".
+  2. Subtítulo (ej. "Iniciar Sesión").
+  3. Campo de email (input type="email").
+  4. Campo de contraseña (input type="password").
+  5. Botón "Ingresar" que cambie de color al pasar el mouse.
+  6. Enlace "¿No tenés cuenta? Registrate".
+
+• Requisitos HTML:
+  - <form> con inputs correctamente estructurados.
+  - Cada input con su <label for="...">.
+  - Atributos required y placeholder.
+
+• Requisitos CSS:
+  - Variables CSS para los colores (--color-primario, --color-fondo, etc.).
+  - Modelo de caja: border, padding, margin, border-radius y box-shadow.
+  - Centrar el formulario en la página (Flexbox o márgenes automáticos).
+  - Estilizar inputs (border, padding, width: 100%).
+  - Pseudoclases :focus en inputs y :hover en el botón.
+  - text-transform: uppercase en el título principal.
+-->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Store - Login</title>
+    <!-- Hoja de estilos externa del login -->
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+    <!-- Contenedor flex que centra la tarjeta en la página -->
+    <div class="container">
+        <form class="login-form">
+            <!-- Título principal (se muestra en mayúsculas por CSS) -->
+            <h1>Food Store</h1>
+            <h2>Iniciar sesión</h2>
+
+            <!-- Campo de email con su label asociado -->
+            <label for="email">Email:</label>
+            <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="tucorreo@ejemplo.com"
+                required
+            >
+
+            <!-- Campo de contraseña con su label asociado -->
+            <label for="password">Contraseña:</label>
+            <input
+                type="password"
+                id="password"
+                name="password"
+                placeholder="Mínimo 8 caracteres"
+                required
+            >
+
+            <button type="submit">INGRESAR</button>
+
+            <!-- Enlace al registro de usuarios -->
+            <p class="registro">¿No tenés cuenta?
+                <a href="#">Registrate acá</a>
+            </p>
+        </form>
+    </div>
+</body>
+</html>

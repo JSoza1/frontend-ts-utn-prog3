@@ -1,0 +1,62 @@
+/* Consigna: ver el comienzo de index.html.
+   Resumen: catálogo con producto destacado en Flexbox y grilla de productos
+   con Grid, respetando la paleta indicada. */
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #f0f2f5;
+}
+
+/* ===== Actividad 1: Flexbox ===== */
+
+/* Contenedor flex: imagen e info en una fila, alineadas y separadas */
+.featured-card {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    background-color: #ffffff;
+}
+
+/* Contenedor flex en columna: apila título, descripción, precio y botón */
+.featured-info {
+    display: flex;
+    flex-direction: column;
+    background-color: #ffffff;
+}
+
+/* ===== Actividad 2: Grid ===== */
+
+/* Contenedor grid: 3 columnas iguales y separación uniforme */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    justify-items: center;
+    text-align: center;
+}
+
+/* Imágenes de las tarjetas del catálogo */
+.product-card img {
+    width: 200px;
+    height: 200px;
+}
+
+/* Fondo blanco de las tarjetas del catálogo (paleta) */
+.product-card {
+    background-color: #ffffff;
+}
+
+/* Cabecera y pie con los colores de la paleta */
+header, footer {
+    background-color: #2c3e50;
+    color: #ffffff;
+}
+
+/* Precio y botón resaltados en verde */
+.price, button {
+    background-color: #2c9d5f;
+    color: #ffffff;
+    text-align: center;
+}

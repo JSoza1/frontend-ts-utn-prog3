@@ -1,0 +1,110 @@
+<!--
+Consigna:
+Trabajo Práctico 1 - HTML: Fundamentos, listas, medios y enlaces.
+
+Armar la ficha de una película o serie usando HTML puro (sin CSS), integrando
+las dos actividades en un mismo documento.
+
+• Actividad 1 - Fundamentos, encabezados y párrafos:
+  - Documento HTML5 válido con <title>, un <h1> con el título de la obra
+    y al menos un <h2> de sección.
+  - Un <p> con los datos técnicos (director, año, duración y género)
+    separados con <br>.
+  - Uno o más <p> con la sinopsis.
+
+• Actividad 2 - Listas, medios y enlaces:
+  - Un <ul> con el reparto principal (el orden no importa).
+  - Un <ol> con algo que sí tenga secuencia (temporadas, pasos, ranking).
+  - Una <img> del póster con su atributo alt.
+  - Un <a> a una fuente externa que abra en una pestaña nueva (target="_blank").
+-->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Título que se ve en la pestaña del navegador -->
+    <title>Spider-Man</title>
+</head>
+<body>
+    <!-- Actividad 1: título principal de la obra -->
+    <h1>Spider-Man</h1>
+
+    <!-- Sección de ficha técnica -->
+    <h2>Ficha técnica</h2>
+    <!-- Cada dato va en su propia línea dentro del mismo párrafo, usando <br> -->
+    <p>
+        Director: Sam Raimi<br>
+        Año: 2002<br>
+        Duración: 121 minutos<br>
+        Género: Acción, Aventura
+    </p>
+
+    <!-- Sección de sinopsis -->
+    <h2>Sinopsis</h2>
+
+    <h3>Sinopsis general (Sin revelaciones / Para antes de ver la película)</h3>
+    <p>
+        Peter Parker es un tímido estudiante de secundaria que vive en Queens con sus
+        tíos May y Ben, sintiendo un amor no correspondido por su vecina, Mary Jane Watson.
+        Su vida da un giro radical cuando es picado por una araña genéticamente modificada
+        en una excursión escolar, lo que le otorga reflejos, fuerza sobrehumana y la
+        capacidad de trepar paredes. Decidido a usar sus dones para ganar dinero, Peter
+        comete un error que culmina en la trágica muerte de su tío Ben. Marcado por la
+        lección de que "un gran poder conlleva una gran responsabilidad", Peter adopta la
+        identidad secreta de Spider-Man para combatir el crimen en Nueva York, mientras
+        intenta equilibrar su vida académica, personal y su amistad con su compañero
+        Harry Osborn.
+    </p>
+
+    <h3>Sinopsis argumental (Continuación / Conflicto central)</h3>
+    <p>
+        A medida que Spider-Man gana popularidad en las calles y genera el rechazo
+        mediático del periódico Daily Bugle, una sombra mucho más peligrosa se proyecta
+        sobre la ciudad. Norman Osborn, un influyente científico y padre de Harry, sufre
+        una alteración mental tras probar en sí mismo un suero militar inestable,
+        transformándose en el letal Duende Verde. Mientras Peter intenta ganarse la vida
+        vendiendo fotos de su propia faceta heroica y se acerca sentimentalmente a Mary
+        Jane, el Duende Verde desata el caos en la ciudad con un único objetivo: erradicar
+        al héroe arácnido o forzarlo a aliarse con él. La colisión entre ambos villano y
+        héroe no solo pondrá a prueba los ideales de Peter, sino que pondrá en riesgo
+        directo la vida de todos los que ama.
+    </p>
+
+    <!-- Actividad 2: lista desordenada porque el orden del reparto no importa -->
+    <h2>Reparto principal</h2>
+    <ul>
+        <li>Tobey Maguire como Peter Parker / Spider-Man</li>
+        <li>Willem Dafoe como Norman Osborn / El Duende Verde (Green Goblin)</li>
+        <li>Kirsten Dunst como Mary Jane Watson</li>
+        <li>James Franco como Harry Osborn</li>
+        <li>Cliff Robertson como Ben Parker (Tío Ben)</li>
+        <li>Rosemary Harris como May Parker (Tía May)</li>
+        <li>J.K. Simmons como J. Jonah Jameson</li>
+        <li>Joe Manganiello como Flash Thompson</li>
+    </ul>
+
+    <!-- Lista ordenada: los aspectos están ordenados por relevancia -->
+    <h2>Los aspectos más relevantes e impactantes de Spider-Man (2002):</h2>
+    <ol>
+        <li>Inauguración de la era moderna del cine de superhéroes: Junto con X-Men (2000), demostró que los cómic books podían convertirse en superproducciones taquilleras de alto presupuesto y calidad dramática, sentando las bases de lo que hoy es el género en Hollywood.</li>
+        <li>Hito histórico en taquilla: Fue la primera película en la historia del cine en superar los 100 millones de dólares recaudados en su primer fin de semana en Estados Unidos, alcanzando un total global de más de 825 millones.</li>
+        <li>El origen del lema emblemático: Inmortalizó para el gran público la mítica frase "Un gran poder conlleva una gran responsabilidad", transmitida por el Tío Ben (Cliff Robertson) como el pilar moral de Peter Parker.</li>
+        <li>Escenas icónicas de la cultura pop: Dejó secuencias imborrables registradas en la historia del cine, como el famoso beso bajo la lluvia de cabeza entre Mary Jane y Spider-Man, galardonado y parodiado en infinidad de ocasiones.</li>
+        <li>Banda sonora y música memorable: La banda sonora compuesta por Danny Elfman creó un tema principal reconocible al instante que definió el tono heroico y melancólico del personaje para toda una generación.</li>
+        <li>Avances tecnológicos en efectos visuales (CGI): Representó un salto cualitativo en la recreación digital de personajes acrobáticos, permitiendo por primera vez ver a Spider-Man columpiarse de forma fluida y dinámica entre los rascacielos de Nueva York.</li>
+        <li>El villano y la dualidad de Willem Dafoe: La interpretación de Willem Dafoe como Norman Osborn / El Duende Verde destacó por la escena del espejo, donde muestra la lucha interna y el desdoblamiento de personalidad sin necesidad de efectos especiales complejos.</li>
+        <li>Casting definitivo y legado duradero: Consolidó a Tobey Maguire como el Spider-Man de referencia para millones de fans y a J.K. Simmons en una interpretación tan perfecta de J. Jonah Jameson que Marvel volvió a contratarlo años después para el Universo Cinematográfico de Marvel (MCU).</li>
+    </ol>
+
+    <!-- Imagen con alt descriptivo: se muestra si no carga y lo leen los lectores de pantalla -->
+    <h2>Póster</h2>
+    <img src="https://static.wikia.nocookie.net/spiderman/images/8/85/Spider-Man2002Poster.png/revision/latest/thumbnail/width/360/height/360?cb=20131213162615&path-prefix=es" alt="Spider-Man (2002)">
+
+    <!-- Enlace externo que se abre en una pestaña nueva -->
+    <h2>Más información</h2>
+    <p>
+        En <a href="https://es.wikipedia.org/wiki/Spider-Man_(pel%C3%ADcula)" target="_blank">Wikipedia</a>
+    </p>
+</body>
+</html>

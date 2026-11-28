@@ -1,0 +1,145 @@
+<!--
+Consigna:
+Trabajo Práctico 2 - HTML: Formularios, tablas y semántica.
+
+Armar una landing con un listado de planes/precios y un formulario de contacto,
+usando HTML puro (sin CSS ni JavaScript).
+
+• Actividad 1 - Formularios HTML:
+  - Un <form> con input de texto para el nombre (con su <label>) y un input email.
+  - Un <select> con al menos 3 opciones.
+  - Un grupo de <input type="radio"> dentro de un <fieldset> con <legend>
+    (todos con el mismo name para que sean excluyentes).
+  - Un <textarea>, un <input type="checkbox"> y un botón de tipo submit.
+
+• Actividad 2 - Tablas y semántica:
+  - Estructurar la página con <header>, <nav>, <main>, <section> y <footer>.
+  - Un <nav> con enlaces internos a las secciones (#planes, #contacto).
+  - Dentro de una <section>, una <table> de al menos 3 filas y 4 columnas,
+    con <thead>, <tbody>, <th scope="col/row"> y <td>.
+-->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Netflis</title>
+</head>
+<body>
+  <!-- Actividad 2: cabecera semántica de la página -->
+  <header>
+    <h1>Netflis</h1>
+    <!-- Navegación con enlaces internos a cada sección -->
+    <nav>
+       <a href="#planes">Planes</a>
+       <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <!-- Contenido principal de la página -->
+  <main>
+    <!-- Sección de planes -->
+    <section id="planes">
+        <h2>Nuestros planes</h2>
+
+        <!-- Actividad 2: tabla de datos comparables -->
+        <table border="1">
+            <thead>
+                <tr>
+                    <!-- scope="col" indica que es un encabezado de columna -->
+                    <th scope="col">Plan</th>
+                    <th scope="col">Precio</th>
+                    <th scope="col">Descripción</th>
+                    <th scope="col">Dispositivos</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <!-- scope="row" indica que es el encabezado de la fila -->
+                    <th scope="row">Plan Básico</th>
+                    <td>$9.99</td>
+                    <td>Acceso a contenido en calidad estándar</td>
+                    <td>1 dispositivo</td>
+                </tr>
+                <tr>
+                    <th scope="row">Plan Estándar</th>
+                    <td>$14.99</td>
+                    <td>Acceso a contenido en calidad HD</td>
+                    <td>2 dispositivos</td>
+                </tr>
+                <tr>
+                    <th scope="row">Plan Premium</th>
+                    <td>$19.99</td>
+                    <td>Acceso a contenido en calidad 4K</td>
+                    <td>4 dispositivos</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <!-- Sección de contacto -->
+    <section id="contacto">
+        <h2>Contactanos</h2>
+
+        <!-- Actividad 1: formulario solo estructural (action="#") -->
+        <form action="#" method="get">
+            <fieldset>
+                <legend>Datos del contacto</legend>
+
+                <!-- Cada campo se asocia a su label con for + id -->
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+            </fieldset>
+
+            <fieldset>
+                <legend>Plan de interés</legend>
+
+                <!-- Select con más de 3 opciones -->
+                <label for="opciones">Opciones:</label>
+                <select id="opciones" name="opciones" required>
+                    <option value="">Seleccionar...</option>
+                    <option value="Basico">Plan Básico</option>
+                    <option value="Estandar">Plan Estándar</option>
+                    <option value="Premium">Plan Premium</option>
+                    <option value="Ninguno">Ninguno</option>
+                </select>
+            </fieldset>
+
+            <fieldset>
+                <legend>Tipo de consulta</legend>
+
+                <!-- Los radios comparten el name "consulta" para ser excluyentes -->
+                <label for="consulta1">Contratación</label>
+                <input type="radio" id="consulta1" name="consulta" value="consulta1" required>
+
+                <label for="consulta2">Soporte técnico</label>
+                <input type="radio" id="consulta2" name="consulta" value="consulta2" required>
+            </fieldset>
+
+            <fieldset>
+                <legend>Mensaje</legend>
+
+                <!-- Campo de texto largo -->
+                <textarea id="mensaje" name="mensaje" rows="4" cols="50" required></textarea>
+                <br>
+
+                <!-- Checkbox para aceptar términos -->
+                <label for="suscripcion">Aceptar términos y condiciones</label>
+                <input type="checkbox" id="suscripcion" name="suscripcion" value="suscripcion" required>
+                <br><br>
+
+                <button type="submit">Enviar</button>
+            </fieldset>
+        </form>
+    </section>
+  </main>
+
+  <!-- Pie de página -->
+  <footer>
+    <p>&copy; 2026 Netflis. Todos los derechos reservados.</p>
+  </footer>
+</body>
+</html>

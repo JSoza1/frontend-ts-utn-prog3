@@ -1,0 +1,100 @@
+<!--
+Consigna:
+Trabajo Práctico 2 - CSS: Flexbox y Grid.
+
+Armar una página de catálogo con un producto destacado (Flexbox) y una grilla
+de productos (Grid), respetando la paleta indicada.
+
+• Actividad 1 - Flexbox:
+  - En .featured-card: display: flex, align-items: center y gap para poner
+    la imagen y la info en fila, alineadas y separadas.
+  - En .featured-info: display: flex con flex-direction: column para apilar
+    título, descripción, precio y botón.
+
+• Actividad 2 - Grid:
+  - En .grid: display: grid con grid-template-columns: repeat(3, 1fr) y gap.
+  - Incluir al menos 6 .product-card con imagen, nombre y precio.
+
+• Paleta:
+  header / footer              → #2c3e50 / #ffffff
+  .featured-card / .product-card → #ffffff
+  .price / botón               → #2c9d5f
+  body                         → #f0f2f5
+-->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Tienda - Catálogo</title>
+    <!-- Vínculo con la hoja de estilos externa -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Mi Tienda</h1>
+    </header>
+
+    <main>
+        <!-- Actividad 1: producto destacado con Flexbox -->
+        <section class="featured">
+            <h2>Producto destacado</h2>
+
+            <!-- Contenedor flex: imagen e info en fila -->
+            <div class="featured-card">
+                <img class="featured-img" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9WMgCvmNDrt2zPNwBksomeYVJ3D11dzzskn8Cm95WPA&s=10" alt="Teclado">
+                <!-- Contenedor flex en columna para apilar los datos -->
+                <div class="featured-info">
+                    <h3>Teclado</h3>
+                    <p>Super teclado con luces LED</p>
+                    <span class="price">$99.99</span>
+                    <button>Comprar</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Actividad 2: catálogo en grilla con Grid -->
+        <section class="catalog">
+            <h2>Catálogo</h2>
+
+            <!-- Contenedor grid de 3 columnas -->
+            <div class="grid">
+                <div class="product-card">
+                    <img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTZO5ebYU-gtJbE2Xk9TRMt-xa6iFai5OHtnULiz-EdoPlJQq9W58YOQ2JM9QiT-ITUtq3X5fHOJD1CdgvmhysPjCu-pPf18HFBClgfgIgdRF6syJggKswTnO3l4M2sqHUER0rUAg&usqp=CAc" alt="Mouse">
+                    <h3>Mouse</h3>
+                    <span class="price">$29.99</span>
+                </div>
+                <div class="product-card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkLRg9NyM0P9axJC75oYqUjdbOH7JnNXm0cFdeREhcXQ&s=10" alt="Monitor">
+                    <h3>Monitor</h3>
+                    <span class="price">$199.99</span>
+                </div>
+                <div class="product-card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2QgzOcNrJS09f_xO1b5wEc94uC4jFXSUi9NwF3mGGWg&s=10" alt="Laptop">
+                    <h3>Laptop</h3>
+                    <span class="price">$599.99</span>
+                </div>
+                <div class="product-card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTahL6bPBDOVCuKtTiQujdbg8ARvpC8lGW1r9exU8OZ6g&s=10" alt="Tablet">
+                    <h3>Tablet</h3>
+                    <span class="price">$299.99</span>
+                </div>
+                <div class="product-card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7dHd-20vS_wuv6ktZ8nIeOVpCCSFhXrbp9FIU_PgwXw&s=10" alt="Celular">
+                    <h3>Celular</h3>
+                    <span class="price">$399.99</span>
+                </div>
+                <div class="product-card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_lwQwvR2ZfGVm8-1lzyfO6etVxQh4cfojQOZAYrFUbw&s=10" alt="Auriculares">
+                    <h3>Auriculares</h3>
+                    <span class="price">$49.99</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Mi Tienda</p>
+    </footer>
+</body>
+</html>

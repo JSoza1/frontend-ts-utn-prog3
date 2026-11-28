@@ -1,0 +1,27 @@
+/* Consigna: ver el comienzo de main.ts.
+   Estilos de la grilla y de las tarjetas de personajes. */
+
+body {
+    background-color: rgb(230, 226, 0);
+}
+
+/* Grilla de 3 columnas iguales */
+.personajes-contenedor {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6rem;
+}
+
+/* Tarjeta individual */
+.personaje-card {
+    border-style: solid;
+    padding: 1rem;
+}
+
+/* Imágenes centradas dentro de la tarjeta */
+.personajes-contenedor img {
+    display: flex;
+    margin: auto;
+    width: 15rem;
+    height: 15rem;
+}

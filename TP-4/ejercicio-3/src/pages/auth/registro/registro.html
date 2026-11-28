@@ -1,0 +1,32 @@
+<!-- Vista de Registro - Integrador TypeScript (la consigna está en src/main.ts) -->
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro</title>
+</head>
+
+<body>
+    <h1>Hola desde el registro</h1>
+
+    <!-- Formulario de registro: solo email y contraseña (sin selector de rol) -->
+    <form id="form">
+
+        <div>
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" autocomplete="off" placeholder="example@example.com" required>
+        </div>
+        <div>
+            <label for="password">password</label>
+            <input type="password" id="password" name="password" autocomplete="off" placeholder="********" required>
+        </div>
+
+        <button type="submit">Registrar</button>
+
+    </form>
+    <script type="module" src="./registro.ts"></script>
+</body>
+
+</html>

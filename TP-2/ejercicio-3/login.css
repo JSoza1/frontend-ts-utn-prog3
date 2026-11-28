@@ -1,0 +1,112 @@
+/* Consigna: ver el comienzo de login.html.
+   Resumen: formulario de login centrado, estilizado con variables CSS,
+   modelo de caja y pseudoclases (:focus y :hover). */
+
+/* Variables CSS: centralizan la paleta del proyecto */
+:root {
+    --color-primario: #ff6347;
+    --color-fondo: #f0f0f0;
+    --color-texto: #333;
+    --color-blanco: #fff;
+    --color-borde: #ddd;
+    --color-focus: #ff4500;
+}
+
+/* Reset básico: el padding y el border no agrandan el ancho total */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: var(--color-fondo);
+}
+
+/* Centrado del formulario con Flexbox */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Tarjeta del formulario: modelo de caja completo */
+.login-form {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--color-blanco);
+    padding: 35px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Título principal en mayúsculas */
+.login-form h1 {
+    color: var(--color-primario);
+    text-align: center;
+    letter-spacing: 2px;
+    font-size: 28px;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+/* Subtítulo del formulario */
+.login-form h2 {
+    color: var(--color-texto);
+    font-size: 16px;
+    text-align: center;
+    margin-bottom: 20px;
+    font-weight: normal;
+}
+
+label {
+    color: var(--color-texto);
+    font-weight: bold;
+    font-size: 14px;
+}
+
+/* Inputs estilizados y a todo el ancho de la tarjeta */
+input {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid var(--color-borde);
+    border-radius: 5px;
+    font-size: 12px;
+    margin-bottom: 10px;
+}
+
+/* Pseudoclase :focus: cambia el borde al hacer clic en el campo */
+input:focus {
+    border-color: var(--color-focus);
+    outline: none;
+}
+
+/* Botón principal */
+button {
+    padding: 10px;
+    font-size: 14px;
+    background-color: var(--color-primario);
+    color: var(--color-blanco);
+    margin-bottom: 10px;
+    border-radius: 5px;
+    border-style: none;
+}
+
+/* Pseudoclase :hover: cambia el color al pasar el mouse */
+button:hover {
+    background-color: var(--color-focus);
+    cursor: pointer;
+}
+
+.registro {
+    font-size: 10px;
+    text-align: center;
+    color: var(--color-texto);
+}
+
+.registro a {
+    color: var(--color-primario);
+    text-decoration: none;
+}

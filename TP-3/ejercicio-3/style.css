@@ -1,0 +1,29 @@
+/* Consigna: ver el comienzo de script.js.
+   Resumen: grilla simple para ordenar las tarjetas de los personajes. */
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f8f400;
+  margin: 0;
+  padding: 1.5rem;
+}
+
+/* Grilla de 3 columnas iguales con separación uniforme */
+#personajes {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+/* Las imágenes ocupan la mitad del ancho de la tarjeta */
+#personajes img {
+  width: 50%;
+}
+
+/* Tarjeta de cada personaje */
+.personaje-card {
+  background-color: #fff;
+  border-radius: 0.5rem;
+  padding: 1rem;
+  text-align: center;
+}
